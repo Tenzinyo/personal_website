@@ -25,7 +25,7 @@ const HeroSection = () => {
                 Hi, I'm Tenzin Uden
               </h1>
               <p className="text-xl sm:text-2xl text-primary-foreground/90 max-w-3xl mx-auto leading-relaxed">
-                A Computer Science and Economics student at Whitman College</p>
+                Senior Computer Science and Economics student at Whitman College</p>
             </div>
           </div>
 
