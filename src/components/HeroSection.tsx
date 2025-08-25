@@ -31,7 +31,7 @@ const HeroSection = () => {
 
           <div className="space-y-6">
             <p className="text-lg text-primary-foreground/80 max-w-2xl mx-auto">
-              I have international experience across the U.S., Australia, Bhutan, and Cambodia, 
+              I have international experiences across the U.S., Australia, Bhutan, and Cambodia, 
               and I enjoy building scalable software, teaching others, and contributing to impactful projects.
             </p>
 
