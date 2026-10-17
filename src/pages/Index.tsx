@@ -4,6 +4,7 @@ import EducationSection from '@/components/EducationSection';
 import SkillsSection from '@/components/SkillsSection';
 import ExperienceSection from '@/components/ExperienceSection';
 import LeadershipSection from '@/components/LeadershipSection';
+import ProjectsSection from '@/components/ProjectsSection';
 import ContactSection from '@/components/ContactSection';
 
 const Index = () => {
@@ -37,6 +38,7 @@ const Index = () => {
         <SkillsSection />
         <ExperienceSection />
         <LeadershipSection />
+        <ProjectsSection />
         <ContactSection />
       </main>
     </div>
