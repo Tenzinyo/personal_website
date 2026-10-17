@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Github, Linkedin, Send } from 'lucide-react';
+import { Mail, Github, Linkedin, Send, Music } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
@@ -99,11 +99,15 @@ const ContactSection = () => {
               </div>
             </div>
 
-            <div className="prose prose-sm text-muted-foreground">
+            <div className="space-y-3 text-sm text-muted-foreground">
               <p>
-                Currently based in Walla Walla, WA, and open to remote opportunities worldwide. 
-                With experience across multiple countries and cultures, I bring a global perspective 
+                Currently based in Virginia, and open to remote opportunities worldwide.
+                With experience across multiple countries and cultures, I bring a global perspective
                 to every project.
+              </p>
+              <p className="flex items-center gap-2">
+                <Music className="h-4 w-4 text-primary shrink-0" />
+                Currently listening to: <span className="font-medium text-foreground">ETA — Gtee</span>
               </p>
             </div>
           </div>
